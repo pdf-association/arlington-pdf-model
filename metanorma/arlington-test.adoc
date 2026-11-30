@@ -164,6 +164,8 @@ The Arlington PDF Model contains definitions for {{ arlington.size }} different 
 
 Copy of *Catalog* dictionary with referenced sections removed.
 
+An Arlington model file of the <<arlfile_Catalog,document catalog dictionary>> is attached.
+
 // cSpell:disable 
 [data2text,pdfobj=../json/Catalog.json]
 ----
@@ -432,5 +434,10 @@ For unencrypted wrapper documents for an encrypted payload document the **{{ ent
 ----
 
 // cSpell:enable
+
+[bibliography]
+== Bibliography
+
+* [[[arl_Catalog,attachment:(../json/Catalog.json)]]], span:classification.pdf-AFRelationship[Data]
 
 
