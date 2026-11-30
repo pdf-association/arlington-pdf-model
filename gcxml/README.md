@@ -12,7 +12,9 @@ Java-based proof of concept CLI utility that can:
 
 1. gives answers to various researcher-type queries that illustrate how XPath can be used against the XML files.
 
-To compile, run `ant` from this directory or use [Apache NetBeans](https://netbeans.apache.org/) or JetBrains [IntelliJ IDEA Community edition](https://www.jetbrains.com/idea/). Output JAR will be in `dist/gcxml.jar`.
+## Compiling (OpenJDK 26)
+
+To compile, run `mvn clean` then `mvn compile` from this directory or use [Apache NetBeans](https://netbeans.apache.org/) or JetBrains [IntelliJ IDEA Community edition](https://www.jetbrains.com/idea/). Output JAR will be in `dist/gcxml.jar`.
 
 ## Notes
 
@@ -39,8 +41,8 @@ To compile, run `ant` from this directory or use [Apache NetBeans](https://netbe
 
 To use GCXML tool run the following command from terminal/command line in the top-level folder (such that `./tsv/` and `./xml/` are sub-folders):
 
-```sh
-java -jar ./gcxml/dist/gcxml.jar
+```console
+$ java -jar ./gcxml/dist/gcxml.jar
 
 GENERAL:
     -version        print version information (current: x.y)
@@ -56,9 +58,8 @@ QUERIES:
     -po key<,key1,...>  return list of potential objects based on a set of given keys for each version of PDF
     -sc         list special cases for every PDF version
     -so         return objects that are not defined to have key Type, or where the Type key is specified as optional
+Note: output might be too long to display in terminal, so it is recommended to always redirect the output to file.
 ```
-
-**Note**: output might be too long to display in terminal, so it is recommended to always redirect the output to file.
 
 The XML version of the PDF DOM grammar (one XML file per PDF version called `pdf_grammarX.Y.xml`) is created from the TSV files and written to the `./xml/` subfolder.
 
