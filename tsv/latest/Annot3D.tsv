@@ -19,7 +19,7 @@ CA	number	2.0		FALSE	FALSE	FALSE	1.0	[fn:Eval((@CA>=0.0) && (@CA<=1.0))]
 BM	name	2.0		FALSE	FALSE	FALSE	Normal	[fn:Deprecated(1.4,Compatible),Normal,Multiply,Screen,Difference,Darken,Lighten,ColorDodge,ColorBurn,Exclusion,HardLight,Overlay,SoftLight,Luminosity,Hue,Saturation,Color]			Table 134 and Table 135
 Lang	string-text	2.0		FALSE	FALSE	FALSE					
 3DD	dictionary;stream	1.6		TRUE	[FALSE];[TRUE]	FALSE				[3DReference];[3DStream]	
-3DV	dictionary;integer;name;string	1.6		FALSE	FALSE	FALSE				[3DView];[];[];[]	
+3DV	dictionary;integer;name;string-text	1.6		FALSE	FALSE	FALSE				[3DView];[];[];[]	
 3DA	dictionary	1.6		FALSE	FALSE	FALSE				[3DActivation]	
 3DI	boolean	1.6		FALSE	FALSE	FALSE	true				
 3DB	rectangle	1.6		FALSE	FALSE	FALSE	@Rect				
