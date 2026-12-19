@@ -9,5 +9,4 @@ CF	dictionary	1.5		FALSE	FALSE	FALSE			[fn:IsMeaningful((@V==4) || ((@V==5) && f
 StmF	name	1.5		FALSE	FALSE	FALSE	Identity	[Identity,DefaultCryptFilter,DefEmbeddedFile]	[fn:IsMeaningful((@V==4) || ((@V==5) && (fn:Extension(ADBE_Extn3) || fn:SinceVersion(2.0))))]		
 StrF	name	1.5		FALSE	FALSE	FALSE	Identity	[Identity,DefaultCryptFilter]	[fn:IsMeaningful((@V==4) || ((@V==5) && (fn:Extension(ADBE_Extn3) || fn:SinceVersion(2.0))))]		
 EFF	name	1.6		FALSE	FALSE	FALSE		[Identity,DefaultCryptFilter,DefEmbeddedFile]	[fn:IsMeaningful((@V==4) || ((@V==5) && (fn:Extension(ADBE_Extn3) || fn:SinceVersion(2.0))))]		
-EncryptMetadata	boolean	1.5		FALSE	FALSE	FALSE	true				
 KDFSalt	string-byte	fn:Extension(ISO_TS_32004,2.0)		FALSE	fn:MustBeDirect()	FALSE			[fn:Eval(fn:AlwaysUnencrypted())]		ISO/TS 32004 integrity protection
