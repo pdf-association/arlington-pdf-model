@@ -1,6 +1,6 @@
 Key	Type	SinceVersion	DeprecatedIn	Required	IndirectReference	Inheritable	DefaultValue	PossibleValues	SpecialCase	Link	Note
 Type	name	2.0		FALSE	FALSE	FALSE		[3DView]			Table 315 and Table 344 - for rich media only
-XN	string	2.0		TRUE	FALSE	FALSE					
+XN	string-text	2.0		TRUE	FALSE	FALSE					
 IN	string	2.0		FALSE	FALSE	FALSE	@XN				
 MS	name	2.0		FALSE	FALSE	FALSE					
 MA	array	2.0		FALSE	FALSE	FALSE				[ArrayOf3DMeasure]	
