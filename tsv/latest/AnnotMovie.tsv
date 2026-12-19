@@ -18,6 +18,6 @@ ca	number	2.0	2.0	FALSE	FALSE	FALSE	@CA	[fn:Eval((@ca>=0.0) && (@ca<=1.0))]			ht
 CA	number	2.0	2.0	FALSE	FALSE	FALSE	1.0	[fn:Eval((@CA>=0.0) && (@CA<=1.0))]			
 BM	name	2.0	2.0	FALSE	FALSE	FALSE	Normal	[fn:Deprecated(1.4,Compatible),Normal,Multiply,Screen,Difference,Darken,Lighten,ColorDodge,ColorBurn,Exclusion,HardLight,Overlay,SoftLight,Luminosity,Hue,Saturation,Color]			Table 134 and Table 135
 Lang	string-text	2.0	2.0	FALSE	FALSE	FALSE					
-T	string	1.2	2.0	FALSE	FALSE	FALSE					
+T	string-text	1.2	2.0	FALSE	FALSE	FALSE					
 Movie	dictionary	1.2	2.0	TRUE	FALSE	FALSE				[Movie]	
 A	boolean;dictionary	1.2	2.0	FALSE	FALSE	FALSE				[];[MovieActivation]	
