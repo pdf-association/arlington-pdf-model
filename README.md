@@ -484,6 +484,8 @@ tsv-filter -H --regex Type:string\* --ge SinceVersion:1.5 *.tsv
 
 * JPedal's [Arlington PDF Model Validator](https://www.idrsolutions.com/docs/jpedal/tutorials/validation/validate-pdfs-with-the-arlington-model) by IDRsolutions
 
+* Open-source [Arlington PDF to JSON Schema Draft 2020-12 Compiler](https://github.com/utilvo/arlington-pdf-json-schema) (and [online tool](https://utilvo.github.io/arlington-pdf-json-schema/)) by [Utilvo](https://utilvo.com)
+
 ---
 
 Copyright 2021-2026 PDF Association, Inc. <https://www.pdfa.org>
