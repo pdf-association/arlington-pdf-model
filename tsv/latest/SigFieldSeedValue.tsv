@@ -4,7 +4,7 @@ Ff	bitmask	1.7		FALSE	FALSE	FALSE	0		[fn:Eval(fn:BeforeVersion(2.0,fn:BitsClear(
 Filter	name	1.5		FALSE	FALSE	FALSE					
 SubFilter	array	1.5		FALSE	FALSE	FALSE				[ArrayOfSignatureSubFilterNames]	
 DigestMethod	array	1.7		FALSE	FALSE	FALSE				[ArrayOfDigestMethod]	https://github.com/pdf-association/pdf-issues/issues/159
-V	integer	1.5		FALSE	FALSE	FALSE		[0,1,2,3]			
+V	integer	1.5		FALSE	FALSE	FALSE		[1,2,3]			
 Cert	dictionary	1.5		FALSE	FALSE	FALSE				[CertSeedValue]	
 Reasons	array	1.5		FALSE	FALSE	FALSE				[ArrayOfStringsText]	
 MDP	dictionary	1.6		FALSE	FALSE	FALSE				[MDPDict]	
