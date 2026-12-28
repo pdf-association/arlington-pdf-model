@@ -10,6 +10,6 @@ Reasons	array	1.5		FALSE	FALSE	FALSE				[ArrayOfStringsText]
 MDP	dictionary	1.6		FALSE	FALSE	FALSE				[MDPDict]	
 TimeStamp	dictionary	1.6		FALSE	FALSE	FALSE				[TimeStampDict]	
 LegalAttestation	array	1.6		FALSE	FALSE	FALSE				[ArrayOfStringsText]	
-AddRevInfo	boolean	1.7		FALSE	FALSE	FALSE					
-LockDocument	name	fn:Eval(fn:Extension(ADBE_Extn3,1.7) || 2.0)		FALSE	FALSE	FALSE		[true,false,auto]			
+AddRevInfo	boolean	1.7		FALSE	FALSE	FALSE	false				
+LockDocument	name	fn:Eval(fn:Extension(ADBE_Extn3,1.7) || 2.0)		FALSE	FALSE	FALSE	auto	[true,false,auto]			
 AppearanceFilter	string-text	fn:Eval(fn:Extension(ADBE_Extn3,1.7) || 2.0)		FALSE	FALSE	FALSE					
