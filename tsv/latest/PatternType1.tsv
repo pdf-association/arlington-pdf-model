@@ -7,7 +7,7 @@ BBox	rectangle	1.2		TRUE	FALSE	FALSE
 XStep	number	1.2		TRUE	FALSE	FALSE					
 YStep	number	1.2		TRUE	FALSE	FALSE					
 Resources	dictionary	1.2		TRUE	FALSE	FALSE				[Resource]	
-Matrix	matrix	1.2		FALSE	FALSE	FALSE					
+Matrix	matrix	1.2		FALSE	FALSE	FALSE	[1 0 0 1 0 0]				
 Length	integer	1.2		TRUE	FALSE	FALSE					
 Filter	array;name	1.2		FALSE	FALSE	FALSE		[];[ASCIIHexDecode,ASCII85Decode,LZWDecode,FlateDecode,RunLengthDecode,fn:SinceVersion(1.5,Crypt)]	[fn:Eval(fn:ArrayLength(DecodeParms)==fn:ArrayLength(Filter))];[]	[ArrayOfCompressionFilterNames];[]	
 DecodeParms	array;dictionary	1.2		FALSE	FALSE	FALSE			[fn:Eval(fn:ArrayLength(DecodeParms)==fn:ArrayLength(Filter))];[]	[ArrayOfDecodeParams];[FilterLZWDecode,FilterFlateDecode,fn:SinceVersion(1.5,FilterCrypt)]	
