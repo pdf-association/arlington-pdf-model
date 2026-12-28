@@ -5,15 +5,15 @@ F	dictionary;string	1.2	2.0	TRUE	FALSE	FALSE				[FileSpecification];[]
 ID	string-byte	1.2	2.0	FALSE	FALSE	FALSE					
 Comments	string-text	1.2	2.0	FALSE	FALSE	FALSE					
 Size	array	1.2	2.0	TRUE	FALSE	FALSE				[ArrayOf_2Integers]	
-CropRect	rectangle	1.2	2.0	TRUE	FALSE	FALSE					
-CropFixed	array	1.2	2.0	FALSE	FALSE	FALSE				[ArrayOf_4Numbers]	
+CropRect	array	1.2	2.0	TRUE	FALSE	FALSE				[ArrayOf_4Integers]	
+CropFixed	rectangle	1.2	2.0	FALSE	FALSE	FALSE	@CropRect				
 Position	array	1.2	2.0	TRUE	FALSE	FALSE				[ArrayOf_8Numbers]	
 Resolution	array	1.2	2.0	FALSE	FALSE	FALSE				[ArrayOf_2Numbers]	
-ColorType	name	1.2	2.0	FALSE	FALSE	FALSE					
+ColorType	name	1.2	2.0	FALSE	FALSE	FALSE	Spot	[Process,Spot,Separation]			
 Color	array	1.2	2.0	FALSE	FALSE	FALSE				[ArrayOfOPI13Color]	
-Tint	number	1.2	2.0	FALSE	FALSE	FALSE					
-Overprint	boolean	1.2	2.0	FALSE	FALSE	FALSE					
+Tint	number	1.2	2.0	FALSE	FALSE	FALSE	1.0				
+Overprint	boolean	1.2	2.0	FALSE	FALSE	FALSE	false				
 ImageType	array	1.2	2.0	FALSE	FALSE	FALSE				[ArrayOf_2Integers]	
 GrayMap	array	1.2	2.0	FALSE	FALSE	FALSE			[fn:Eval((fn:ArrayLength(GrayMap) mod 2)==0)]	[ArrayOfIntegersGeneral]	
-Transparency	boolean	1.2	2.0	FALSE	FALSE	FALSE					
+Transparency	boolean	1.2	2.0	FALSE	FALSE	FALSE	true				
 Tags	array	1.2	2.0	FALSE	FALSE	FALSE				[ArrayOfTags]	
