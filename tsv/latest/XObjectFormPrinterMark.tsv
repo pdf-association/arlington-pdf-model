@@ -1,7 +1,7 @@
 Key	Type	SinceVersion	DeprecatedIn	Required	IndirectReference	Inheritable	DefaultValue	PossibleValues	SpecialCase	Link	Note
 Type	name	1.4		FALSE	FALSE	FALSE		[XObject]			Table 5, Table 93 and Table 399
 Subtype	name	1.4		TRUE	FALSE	FALSE		[Form]			
-FormType	integer	1.4		FALSE	FALSE	FALSE		[1]			
+FormType	integer	1.4		FALSE	FALSE	FALSE	1	[1]			
 BBox	rectangle	1.4		TRUE	FALSE	FALSE					
 Matrix	matrix	1.4		FALSE	FALSE	FALSE	[1 0 0 1 0 0]				
 Resources	dictionary	1.4		FALSE	FALSE	FALSE				[Resource]	
