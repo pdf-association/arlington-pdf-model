@@ -16,5 +16,5 @@ E	string-text	1.5		FALSE	FALSE	FALSE
 ActualText	string-text	1.4		FALSE	FALSE	FALSE					
 AF	array	fn:Eval(fn:Extension(ISO_19005_3,1.7) || 2.0)		FALSE	FALSE	FALSE				[ArrayOfAFFileSpecifications]	
 NS	dictionary	2.0		FALSE	TRUE	FALSE				[Namespace]	
-PhoneticAlphabet	name	2.0		FALSE	FALSE	FALSE	ipa				
+PhoneticAlphabet	name	2.0		FALSE	FALSE	FALSE	ipa	[ipa,x-sampa,zh-Latn-pinyin,zh-Latn-wadegile,*]			
 Phoneme	string-text	2.0		FALSE	FALSE	FALSE					
